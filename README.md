@@ -11,3 +11,5 @@ Relying on resource platforms such as the school's smart greenhouse and Amazon C
 •	模式：小农户基础功能永久免费；合作社/农业企业VIP定制收费；
 
 •	落地：已和宁夏国力达工贸（4年渠道合作）、宁夏颜淇农业（2年技术帮扶）、宁夏智睿宝农业试点；试点效果：农药用量下降30%，病害损失降低15 20%，每亩减损约500元；
+
+• 下载：右方或频道最后点击“发行”选择.app进行下载
